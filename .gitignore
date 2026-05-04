@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Data files — exclude large raw data if needed
+# Uncomment the line below if you do NOT want to commit the CSV to GitHub
+# data/loan_approval_data.csv
+
+# Generated outputs (re-created by running notebooks)
+outputs/Prepared_Classification_Dataset.csv
+outputs/Prepared_Regression_Dataset.csv
